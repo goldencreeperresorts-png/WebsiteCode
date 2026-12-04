@@ -182,6 +182,12 @@ p{font-size:15px;line-height:1.85;color:var(--muted);font-weight:400}
 .book__form input,.book__form select{width:100%;min-width:0;background:transparent;border:0;border-bottom:1px solid rgba(240,196,119,.6);color:var(--ivory);font:inherit;font-size:14px;letter-spacing:.04em;text-transform:none;padding:10px 0;color-scheme:dark}
 .book__form select option{color:var(--ink)}
 .book__form .btn{padding:16px 26px}
+.book__panel{display:grid;grid-template-columns:1fr minmax(0,440px);gap:clamp(30px,5vw,60px);align-items:center;text-align:left}
+.book__intro .title{margin:0}
+.book__lead{margin:18px 0 0;color:rgba(247,244,236,.85);font-size:15px;line-height:1.8;max-width:38ch}
+.book__help{margin:22px 0 0;font-size:10.5px;letter-spacing:.2em;text-transform:uppercase;line-height:2;color:rgba(247,244,236,.7)}
+.book__help a{color:var(--gold-soft);border-bottom:1px solid rgba(240,196,119,.5);white-space:nowrap}
+.book__widget{min-width:0}
 .book__alt{margin:28px 0 0;display:flex;flex-direction:column;align-items:center;gap:14px;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:rgba(247,244,236,.75)}
 .book__icons{display:flex;gap:14px}
 .book__icons a{width:48px;height:48px;border-radius:50%;border:1px solid rgba(240,196,119,.6);display:grid;place-items:center;color:var(--gold-soft);transition:background-color .3s,color .3s}
@@ -286,8 +292,8 @@ img.pos-right{object-position:78% 50%}
   .split--text-left .split__text{order:2}
   .split__text{max-width:none}
   .gallery__intro{position:static}
-  .book__form{grid-template-columns:1fr 1fr}
-  .book__form .btn{grid-column:1/-1}
+  .book__panel{grid-template-columns:1fr;text-align:center}
+  .book__lead{margin-left:auto;margin-right:auto}
   .footer__top{gap:28px}
   .footer__logo{order:-1;justify-self:center;height:64px}
   .footer__social,.footer address{justify-self:center;text-align:center}

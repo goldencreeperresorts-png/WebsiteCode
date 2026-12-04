@@ -191,19 +191,16 @@
     <section class="book" id="book">
       <div class="book__media"><img src="img/valley.jpg" alt=""></div>
       <div class="book__panel reveal">
-        <h2 class="title title--light">Book your stay</h2>
-        <form class="book__form" id="bookForm">
-          <label>Check-in<input type="date" name="checkin" required></label>
-          <label>Check-out<input type="date" name="checkout" required></label>
-          <label>Guests<select name="guests">
-            <option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option>
-            <option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>13</option><option>14</option><option>15</option>
-          </select></label>
-          <label>Stay<select name="stay">
-            <option>Entire villa (5 bedrooms)</option><option>1 bedroom</option><option>2 bedrooms</option><option>3 bedrooms</option><option>4 bedrooms</option>
-          </select></label>
-          <button class="btn btn--gold" type="submit">Book</button>
-        </form>
+        <div class="book__intro">
+          <h2 class="title title--light">Book your stay</h2>
+          <p class="book__lead">Choose your dates to see live availability and the total for your stay, then book and pay securely online.</p>
+          <p class="book__help">Questions first? <a href="https://wa.me/917845917990" target="_blank" rel="noopener">WhatsApp us</a> or call <a href="tel:+917845917990">+91 78459 17990</a></p>
+        </div>
+        <div class="book__widget">
+          <div data-symplehost-widget="calendar" data-src="https://www.symplehost.rentals/sites/gckodai/embed/calendar/086a57df-da17-40b7-aec0-eefdcb1b0f37?bg=F7F4EC&amp;fg=2A2F2A&amp;bd=F0C477&amp;bw=1&amp;rad=0&amp;fu=https%3A%2F%2Ffonts.googleapis.com%2Fcss2%3Ffamily%3DCormorant%2BGaramond%3Awght%40400%3B700%26family%3DRaleway%3Awght%40400%3B700%26display%3Dswap&amp;fh=Cormorant+Garamond&amp;fb=Raleway" data-title="Booking calendar for Golden Creeper | Luxe villa with Mountain view" data-target="_top" data-height="370">
+            <iframe src="https://www.symplehost.rentals/sites/gckodai/embed/calendar/086a57df-da17-40b7-aec0-eefdcb1b0f37?bg=F7F4EC&amp;fg=2A2F2A&amp;bd=F0C477&amp;bw=1&amp;rad=0&amp;fu=https%3A%2F%2Ffonts.googleapis.com%2Fcss2%3Ffamily%3DCormorant%2BGaramond%3Awght%40400%3B700%26family%3DRaleway%3Awght%40400%3B700%26display%3Dswap&amp;fh=Cormorant+Garamond&amp;fb=Raleway&amp;target=_top" title="Booking calendar for Golden Creeper | Luxe villa with Mountain view" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-top-navigation-by-user-activation" allow="payment" style="width:100%;height:620px;border:0;display:block"></iframe>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -468,5 +465,6 @@
   </footer>
 
   <script src="../js/main.js"></script>
+  <script async src="https://www.symplehost.rentals/embed.js"></script>
 </body>
 </html>
